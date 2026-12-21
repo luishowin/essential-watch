@@ -2,7 +2,7 @@
 
 The Essential Watch: a calm, repairable wrist instrument that sits between the
 Casio F-91W and the Apple Watch Ultra. A personal product project by
-[Beben Design](https://beben.design). Accessible enough for everyday wear,
+[Beben Design](https://bebendesign.com). Accessible enough for everyday wear,
 tough enough for the trail.
 
 This repository holds the whole project: the hardware specification, the watch
